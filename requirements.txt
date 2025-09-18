@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+sentencepiece
+langchain-core        
+langchain-community   
+faiss-cpu
+python-telegram-bot
